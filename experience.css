@@ -1,0 +1,41 @@
+body{
+margin: 0;
+font-family: Arial,  sans-serif;
+background-color: cyan;
+
+}
+nav{
+background-color: rgb(182, 182, 102);
+padding: 15px;
+text-align: center;
+
+}
+nav a{
+color: white;
+text-decoration: none;
+margin: 0 20px;
+font-weight: bold;
+
+
+}
+nav a :hover{
+    color: gold;
+}
+.experience{
+
+    max-width: 900px;
+    margin: 40px;
+    background-color: antiquewhite;
+    padding: 30px;
+    border-radius: 10px;
+
+}
+.experience h1{
+    text-align: center;
+    color:burlywood
+}
+.experience p{
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 20px;
+}
